@@ -1,0 +1,44 @@
+Acme Cloud Billing Policy
+
+Billing Cycle
+-------------
+Subscriptions are billed monthly or annually, in advance, on the calendar day
+you first subscribed. Usage-based charges (API calls above your plan quota) are
+metered during the month and added to the following invoice.
+
+Invoices
+--------
+Every invoice is emailed to your account's billing contact and is also available
+under Settings > Billing > Invoices. Each invoice shows the base subscription,
+metered usage, taxes, and any credits applied.
+
+Payment Methods
+---------------
+We accept major credit cards and ACH bank transfer for annual plans. Update your
+payment method at Settings > Billing > Payment Method. A failed payment is retried
+automatically after 3 and 7 days before the account is suspended.
+
+Billing Dispute Resolution Timeline
+-----------------------------------
+If you believe an invoice is incorrect, open a billing review from the invoice
+page. Standard billing reviews are acknowledged within 1 business day and
+resolved within 5 business days. Complex disputes that require usage log audits
+may take up to 10 business days. You are not charged late fees on amounts that are
+under active review. A written summary of the outcome is sent when the review
+closes.
+
+Proration and Plan Changes
+--------------------------
+Upgrading mid-cycle applies a prorated charge immediately; downgrading takes
+effect at the next renewal and is credited on a prorated basis.
+
+Taxes
+-----
+Applicable sales tax or VAT is calculated from your billing address. Tax-exempt
+organizations can upload an exemption certificate under Settings > Billing > Tax.
+
+Questions
+---------
+For questions about a specific charge, refund eligibility, or a duplicate charge,
+contact the billing team — these account-specific cases are handled by a human
+billing specialist.

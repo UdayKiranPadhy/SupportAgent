@@ -1,0 +1,35 @@
+Refund and Charge Policy
+
+Overview
+--------
+This document describes when refunds are available. Specific refund requests,
+disputed charges, and duplicate-charge investigations are handled by a human
+billing specialist, because they require verifying account and payment details.
+
+Refund Eligibility
+------------------
+- Monthly plans: non-refundable once the billing period has started, but you can
+  cancel to stop future charges.
+- Annual plans: a prorated refund of unused full months is available within the
+  first 30 days of the term.
+- Usage-based (metered) charges are non-refundable once the usage has occurred.
+
+Duplicate or Incorrect Charges
+------------------------------
+If you see a duplicate charge, an amount you do not recognize, or were charged
+after cancelling, do not worry — these are corrected. Because resolving them
+requires looking at your payment records, a billing specialist will review the
+charge, confirm the error, and issue any refund owed. Refunds are returned to the
+original payment method and typically post within 5 to 10 business days depending
+on your bank.
+
+How Long Refunds Take
+---------------------
+Once approved, card refunds appear within 5–10 business days; ACH refunds within
+3–5 business days.
+
+Chargebacks
+-----------
+Please contact us before filing a chargeback with your bank — we can usually
+resolve duplicate or incorrect charges faster directly, and an open chargeback
+freezes the account until the bank's process completes.

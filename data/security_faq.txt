@@ -1,0 +1,34 @@
+Security FAQ
+
+Data Encryption
+---------------
+All traffic to Acme Cloud is encrypted in transit with TLS 1.2 or higher. Data at
+rest is encrypted with AES-256. Backups are encrypted with the same standard.
+
+Compliance
+----------
+Acme Cloud is SOC 2 Type II audited annually and supports GDPR data processing
+agreements. Subprocessors are listed on our trust page.
+
+API Key Safety
+--------------
+Treat API keys like passwords. Store them in environment variables or a secrets
+manager, never in client-side code or version control. Rotate keys under
+Settings > API Keys if you suspect exposure; the old key stops working
+immediately when revoked.
+
+Data Residency
+--------------
+Enterprise customers can choose a US or EU data region at workspace creation. The
+region cannot be changed afterward without a migration arranged with support.
+
+Reporting a Vulnerability
+-------------------------
+Report security issues to security@acmecloud.com. We acknowledge reports within
+24 hours and do not pursue good-faith researchers who follow responsible
+disclosure.
+
+Single Sign-On
+--------------
+SAML and OIDC single sign-on are available on Enterprise plans. See the SSO and
+MFA guide for setup steps.

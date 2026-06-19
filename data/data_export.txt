@@ -1,0 +1,30 @@
+Exporting Your Data
+
+Self-Service Export
+-------------------
+You can export your workspace data at any time under Settings > Data > Export.
+Choose the datasets to include (records, logs, members) and a format: CSV or JSON.
+Small exports download immediately; larger exports are prepared in the background
+and a download link is emailed when ready. Links expire after 72 hours.
+
+Scheduled Exports
+-----------------
+Pro and Enterprise plans can schedule recurring exports (daily, weekly, monthly)
+delivered to an Amazon S3 bucket or Google Cloud Storage bucket you own. Configure
+these under Settings > Data > Scheduled exports.
+
+API Export
+----------
+Programmatic export uses the GET /v1/export endpoint, which returns a job id; poll
+GET /v1/export/{id} until status is "ready" and then download from the signed URL
+it returns. Exports are subject to your plan's rate limits.
+
+What Is Included
+----------------
+Exports include your records and metadata. They do not include API keys, billing
+card details, or other users' personal credentials.
+
+Data After Account Closure
+--------------------------
+Export your data before closing an account. After the 30-day grace period that
+follows account closure, data is permanently deleted and can no longer be exported.

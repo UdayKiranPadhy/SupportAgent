@@ -1,0 +1,31 @@
+Login and Page-Loading Troubleshooting
+
+If the dashboard will not load, pages appear blank, or the interface seems frozen,
+the cause is almost always stale browser data. Work through these steps in order.
+
+1. Clear cookies and cache
+   - Chrome/Edge: open Settings > Privacy and security > Clear browsing data.
+     Select "Cookies and other site data" and "Cached images and files", choose
+     "All time", then click Clear data.
+   - Firefox: Settings > Privacy & Security > Cookies and Site Data > Clear Data.
+   - Safari: Settings > Privacy > Manage Website Data > Remove All.
+   After clearing, fully close and reopen the browser, then sign in again.
+
+2. Try a hard refresh
+   Press Ctrl+Shift+R (Windows/Linux) or Cmd+Shift+R (Mac) to force the browser to
+   reload the interface without using the cache.
+
+3. Disable extensions / try incognito
+   Ad blockers and privacy extensions can break the dashboard. Open a private or
+   incognito window, or temporarily disable extensions, and try again.
+
+4. Check supported browsers
+   Use the current version of Chrome, Edge, Firefox, or Safari. The interface does
+   not support Internet Explorer.
+
+5. Check the status page
+   If the steps above do not help, the issue may be on our side. Visit
+   status.acmecloud.com to see whether an incident is in progress.
+
+If pages still fail to load after clearing cookies and cache, capture a screenshot
+of any error and the browser console (F12 > Console) and contact support.

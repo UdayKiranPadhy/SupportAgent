@@ -1,0 +1,13 @@
+# Core
+google-genai>=0.8.0          # Gemini LLM + text-embedding-004
+streamlit>=1.30.0            # Chat web UI
+chromadb>=0.4.0             # Local persistent vector database
+langchain>=0.1.0            # Orchestration helpers
+langchain-text-splitters>=0.0.1   # RecursiveCharacterTextSplitter
+pypdf>=3.0.0               # PDF parsing
+python-dotenv>=1.0.0        # .env loading
+numpy>=1.24.0              # Mock embeddings / vector math
+
+# Build / test tooling
+fpdf2>=2.7.0               # Generates data/password_reset_guide.pdf
+pytest>=7.0.0
