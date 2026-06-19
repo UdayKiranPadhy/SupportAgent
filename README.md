@@ -211,3 +211,4 @@ API quota. The sidebar shows which mode is active.
 - `.env`, `chroma_db*/`, and the virtualenv are git-ignored.
 - If you change documents in `data/`, click **Rebuild index** in the sidebar (or
   rerun step 5).
+# SupportAgent
